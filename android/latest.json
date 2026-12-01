@@ -1,0 +1,12 @@
+{
+  "schema": "vtt-android-release-1",
+  "packageId": "de.privjop.vttstudium.localtest",
+  "versionName": "6.0.32-test.218289398",
+  "versionCode": 218289398,
+  "apkUrl": "https://github.com/git-privjop/JW-VTT-STUDIUM-INSTALL/releases/download/android-218289398/VTT-STUDIUM-6.0.32-LOKAL-TEST-218289398.apk",
+  "apkSha256": "7800e232bda602571ab993896306afe4cb94272d3d1ec70c5658a2c6f49928b4",
+  "apkBytes": 4084580,
+  "releasedAt": "2026-12-01T12:30:07Z",
+  "released": true,
+  "signature": "Gc96HtmQ1+oBo5zb8RPV3dBu6tm4ZR1QX8My+CrlNzXvMEiIaMkDuaA3rEUGch8XvGtebKknfqeaE991pxU5sjkTpLxs2kPw2w3PKJ6Uy+bO7m6j7DPSJ81k9vFbox7Ntn5+IcP1F8RPZ+aNL3MT+RV+5MMgRwGWhwlldrgXVqzo4ZXjGAa8SwKF0W9DfgP9+GgZCrujFhf+cAvVG4QDVuN+E1Z4pTwmOhims8lrEWrtEyhx8rBdFQj1+tJ78n0tpYep8WIQDp5ZEyTqTOnLfNJhrRvj5CCyGmRLaUkOFfwXHer2ukq2/90O84wRxjQoxxvAGeLzSICz9HEKvUoJlwt3bw8fMrVGxktYQAKGW8HpOoOr89qut60zxGJolwzkx4yjIWiFNp0ZTGJ99/bL6usMEiaZemGjPtHFdYCpUqnSwVoXkOkTSFrV/DtZTPdmOe3/WWgnCAeTQkXRMVS04TI9ZyJpJP74/tGs5nOyMoI8EL+HTDuNiCTH9C3LJp8P"
+}
