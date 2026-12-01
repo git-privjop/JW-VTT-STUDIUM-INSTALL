@@ -1,12 +1,12 @@
 {
   "schema": "vtt-android-release-1",
   "packageId": "de.privjop.vttstudium.localtest",
-  "versionName": "6.0.32-test.218289398",
-  "versionCode": 218289398,
-  "apkUrl": "https://github.com/git-privjop/JW-VTT-STUDIUM-INSTALL/releases/download/android-218289398/VTT-STUDIUM-6.0.32-LOKAL-TEST-218289398.apk",
-  "apkSha256": "7800e232bda602571ab993896306afe4cb94272d3d1ec70c5658a2c6f49928b4",
+  "versionName": "6.0.32-test.218292627",
+  "versionCode": 218292627,
+  "apkUrl": "https://github.com/git-privjop/JW-VTT-STUDIUM-INSTALL/releases/download/android-218292627/VTT-STUDIUM-6.0.32-LOKAL-TEST-218292627.apk",
+  "apkSha256": "0a7f5efcf7536a61f1388c30775a676886e42e0d75f232c060711e47a82b56e1",
   "apkBytes": 4084580,
-  "releasedAt": "2026-12-01T12:50:24Z",
-  "released": false,
-  "signature": "f8rh0AjXrR/RB+8Q6nvhsv9g13XJiB3vBtpVGmQo2Km5q+jeOtioabj9svfhhT7g/iAOBwvolPb0caAHljdv8POhATdDmxWqIDLxVDtw7xyxvhTO7KJr6Fv3tjH86EKjGqtCpbdCqPzAZngD5s9WVH/MfPG9JscMNepXMUMLupvSHhDlGR0NJ9Vnik3W5FMTN1fHI/ozns0bPES40a1AY4335B/VrugKlHvNse6pe4znMBPe2TZreHP2UmMi3gTnSRhPj+QvD+EvT17kCDf1gwhvYGzpOgGCfc8/Ny5RqqBWgY7n0IE42D4z3cRz3ijOTZ12YRjLtmFruvlnuSvy4I7p8E39B2r+eL2g7MNuL4oTiBEl/ti0gY66cyXi7EcPV7B25K1UM83XkjgWGZS3KBlmo1AP2ZKDgoXdyXZaK/eTgII+bH9rMqIKq1wxlvbAW0Dhi/IbjUvWiWKnd73FPdYad40A4pUqvpt1+9JcRd+237uP32tcrlLZ9dtyJyYw"
+  "releasedAt": "2026-12-01T12:52:40Z",
+  "released": true,
+  "signature": "biofmO+9bWutFNmEbPUIf7RVa9k37DRU5LpnedNlNa/URZLAHic7qNi9qWodV8z39qDTsud8H1iaI1GI3kZFM4eUxIkJMSA2ffYdRkopBNl+3ARCuaiZjirseh9FRTa2Q28AM+cLsCBPp8ysM/T5jXo3UopMAlgiFmyZ5c88WZyJNZrV3J2JqXBoNyT5lk/hG3VsKR/XmhxuESH8Fp7Em9nw1om91eOK6+zypPAtXE41zQPiDd35ttXPXBtscu8WxBGXC5eakpZr9EzbKOznygjuaFT6Q6Sv7ihWryIeiluKVUkvbxEC5ICren/Bvc1k10hHEKsDNvHYU/Sap4h+IdqcR+ZglUWFtYgbSD9isX9D8wMhFQwh07YhQQ6BJg1cVJJ38s+EK2zcE+E6CyHP5A+X0qcHHlJfXWIxPiqjy07rJh1ce7i3ja58Bn/XCUxmY7eFv3sNwYCIgd/nRuLLfp0lCjBc02lJx5Q6IRvgfmPhgtvGdRS90nzSBbMCrRXT"
 }
